@@ -1,11 +1,4 @@
-try {
-    String bgImageUrl = "https://github.com/kriji98/whattocook_prealpha/blob/master/image/wiki.jpg";
-    BufferedImage bgImage = ImageIO.read(new URL(bgImageUrl));
-    TexturePaint background = new TexturePaint(bgImage, new Rectangle2D.Double(0.0, 0.0, 1.0, 1.0));
-    plot.getPlotArea().setBackground(background);
-} catch (IOException e) {
-    ...
-}
+
 # **What to cook   Android приложение**
 ## **Какво представлява?**
 What to cook е Android приложение, което ти помага да избереш какво да сготвиш. Ако имаш продукти в хладилника, но не знаеш какво да ги правиш и  ако нямаш продукти, но искаш идея това приложение ще ти помогне. 
