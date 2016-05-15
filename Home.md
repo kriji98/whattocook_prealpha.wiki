@@ -5,9 +5,13 @@ What to cook е Android приложение, което ти помага да 
 ### **Инсталиране:**
 За да бъде инсталирано приложението трябва да изпълните няколко стъпки:
 
-1) Да клонирате репозиторито [https://github.com/kriji98/whattocook_prealpha.git](https://github.com/kriji98/whattocook_prealpha.git), за да вземете проекта
+1) Да клонирате репозиторито [https://github.com/kriji98/whattocook_prealpha.git]
+(https://github.com/kriji98/whattocook_prealpha.git), за да вземете проекта
+
 2)Да имате инсталирано Android Studio
+
 3)Трябва да импортнете проекта в Android Studio
+
 4)След това вече можете да си го качите на телефона и да тествате
 
 ### **Видео:**
