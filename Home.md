@@ -1,4 +1,4 @@
-> background-image: https://github.com/kriji98/whattocook_prealpha/blob/master/image/wiki.png> 
+ background-image: https://github.com/kriji98/whattocook_prealpha/blob/master/image/wiki.png
 # **What to cook   Android приложение**
 ## **Какво представлява?**
 What to cook е Android приложение, което ти помага да избереш какво да сготвиш. Ако имаш продукти в хладилника, но не знаеш какво да ги правиш и  ако нямаш продукти, но искаш идея това приложение ще ти помогне. 
