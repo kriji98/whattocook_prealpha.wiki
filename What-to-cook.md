@@ -6,5 +6,6 @@ https://members.000webhost.com/
 **За инсталация:**
 * Клонирайте следното репозитори: https://github.com/kriji98/whattocook_prealpha.git
 * Отворете проекта с Android Studio и го билднете. 
+* Тествайте
   
-Видеото можете да видите [тук](https://www.youtube.com/watch?v=pbpnE6jRS1g)
+Видеото за проекта ни можете да видите [тук](https://www.youtube.com/watch?v=pbpnE6jRS1g)
