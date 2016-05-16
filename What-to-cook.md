@@ -7,4 +7,4 @@ What to cook е Android приложение, което Ви помага да 
  * Трябва да импортнете проекта в Android Studio
  * След това вече можете да си го качите на телефона и да тествате 
   
-Видеото за проекта ни можете да видите [тук](https://www.youtube.com/watch?v=pbpnE6jRS1g)
+**Видеото за проекта ни можете да видите [тук](https://www.youtube.com/watch?v=pbpnE6jRS1g)**
