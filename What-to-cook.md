@@ -8,4 +8,4 @@ https://members.000webhost.com/
 * Отворете проекта с Android Studio и го билднете. 
 * След това тествайте 
   
-Видеото на проекта можете да видите [тук](https://www.youtube.com/watch?v=pbpnE6jRS1g)
+Видеото на проекта можете да видите [тук](https://www.youtube.com/watch?v=8Tb5tieIICs)
